@@ -20,7 +20,6 @@
 
 <p align="center">
   <img src="screenshots/scanner.png" width="200" alt="Scanner">
-  <img src="screenshots/customize.png" width="200" alt="Customize a QR code">
   <img src="screenshots/history.png" width="200" alt="History">
   <img src="screenshots/settings.png" width="200" alt="Settings">
 </p>
